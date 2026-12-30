@@ -38,6 +38,7 @@ alias video='yt-dlp -f "bestvideo[height<=1080]+bestaudio[abr<=64]/best[height<=
 alias cc=claude
 alias ccd='claude --dangerously-skip-permissions'
 alias lg=lazygit
+alias pr=gh pr checkout
 
 deploy() {
   echo "deploy: $(git_current_branch) -> origin/deploy/$1"
